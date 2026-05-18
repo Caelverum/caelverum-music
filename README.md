@@ -1,2 +1,3 @@
-# caelverum-music
-Caelverum Music - Official Music Player &amp; Charts
+# Caelverum Music
+
+Modern artist hub and music charts powered by GitHub Pages.
