@@ -1,0 +1,10 @@
+const art=(a,b,label)=>`data:image/svg+xml;charset=UTF-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900"><defs><radialGradient id="g"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient></defs><rect width="1200" height="900" fill="url(#g)"/><circle cx="650" cy="390" r="300" fill="none" stroke="white" stroke-opacity=".18" stroke-width="3"/><circle cx="650" cy="390" r="220" fill="none" stroke="white" stroke-opacity=".12"/><text x="70" y="790" fill="white" font-family="Arial" font-size="82" font-weight="700">${label}</text></svg>`)}`;
+window.CAELVERUM_CONTENT={hero:{title:"Promise",artist:"DJ Zhee Zhee · Fusion 05, No. 88",cover:art('#5b168f','#05040a','PROMISE'),audio:""},cards:[
+{title:"Promise",type:"Song of the week",description:"Eternal reassurance, transmitted from Fusion 05.",image:art('#8520b5','#09030e','PROMISE'),action:"play",layout:"wide"},
+{title:"Lift",type:"Playlist world",description:"Heavy energy for strength, focus and the final rep.",image:art('#6219a8','#04131a','LIFT'),href:"#",layout:"tall"},
+{title:"Paradise",type:"Playlist world",description:"Eternal serenades, warm nights and electric romance.",image:art('#087a96','#3d0d58','PARADISE'),href:"#"},
+{title:"Fight",type:"Playlist world",description:"Walk in ready. Leave nothing in reserve.",image:art('#921d4f','#13040c','FIGHT'),href:"#"},
+{title:"PearceSpectre",type:"Featured artist",description:"High-energy focus bangers for fight, lift, win and conquer.",image:art('#742da6','#070712','PEARCESPECTRE'),href:"https://www.instagram.com/pearcespectre/",layout:"wide",id:"artists"},
+{title:"My Heart",type:"After dark",description:"Music for beautiful anomalies.",image:art('#c22772','#10102d','MY HEART'),href:"#"},
+{title:"DJ Zhee Zhee",type:"Featured artist",description:"EDM, R&B and sonic earworms across worlds.",image:art('#bb6c13','#1c071a','DJ ZHEE ZHEE'),href:"https://www.instagram.com/djzheezhee/"},
+{title:"Sonic Remedies",type:"By SOOZHEE",description:"Audio sensory music medicine for the mind.",image:art('#333b99','#160523','SONIC REMEDIES'),href:"https://www.soozhee.com",layout:"wide"}]};
