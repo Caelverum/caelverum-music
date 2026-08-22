@@ -1,18 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caelverum Music</title>
-    <style>
-        body { font-family: system-ui, sans-serif; background: #0a0a0a; color: #fff; margin: 0; padding: 20px; }
-        h1 { color: #00ff9d; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05040a">
+  <meta name="description" content="CAELVERUM MUSIC — playlist worlds, artists and sonic experiences.">
+  <title>CAELVERUM MUSIC</title>
+  <link rel="preconnect" href="https://drive.google.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-    <h1>🎵 Caelverum Music</h1>
-    <p>Welcome to the official Caelverum Music Charts.</p>
-    <p>Soozhee artist page is ready in the backend.</p>
-    <p>Upload your music files to /music/ and images to /images/ then let me know!</p>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="CAELVERUM Music home"><span class="brand-mark">C</span><span>CAELVERUM <b>MUSIC</b></span></a>
+    <nav aria-label="Main navigation"><a href="#worlds">Playlists</a><a href="#artists">Artists</a><button class="sound-toggle" type="button" aria-label="Play song of the week">▶ Spotlight</button></nav>
+  </header>
+  <main id="top">
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="eyebrow">Broadcasting from the CAELVERUM universe</p>
+      <h1 id="intro-title">Choose your<br><i>frequency.</i></h1>
+      <p class="intro-copy">Playlist worlds for focus, fire, movement and escape. Enter anywhere.</p>
+      <a class="scroll-cue" href="#worlds">Explore the gallery <span>↓</span></a>
+    </section>
+    <section class="gallery" id="worlds" aria-label="Playlist and artist gallery"></section>
+  </main>
+  <div class="player" id="player" aria-label="Song of the week player">
+    <img id="player-cover" alt=""><button class="player-play" id="player-play" type="button" aria-label="Play">▶</button>
+    <div class="player-copy"><span>Song of the week</span><strong id="player-title">Promise</strong><small id="player-artist">DJ Zhee Zhee · Fusion 05, No. 88</small></div>
+    <div class="player-progress"><i id="player-progress"></i></div><span class="player-time" id="player-time">0:00</span><button class="player-share" id="player-share" type="button">Share</button><audio id="audio" preload="none"></audio>
+  </div>
+  <dialog id="share-dialog"><button class="dialog-close" type="button" aria-label="Close">×</button><p class="eyebrow">Send the frequency</p><h2>Share this world</h2><div class="share-grid"><button data-share="native">Share…</button><a data-share="x" target="_blank" rel="noopener">X</a><a data-share="linkedin" target="_blank" rel="noopener">LinkedIn</a><button data-share="copy">Copy link</button></div><p class="share-note">On mobile, “Share…” opens Instagram, TikTok, Snapchat and other installed apps.</p></dialog>
+  <footer><span>© CAELVERUM MUSIC</span><span>Music for clarity · focus · results · winning · life</span></footer>
 </body>
 </html>
